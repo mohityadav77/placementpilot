@@ -1,9 +1,25 @@
 import express from "express";
 const app = express();
 const port = 3000;
-
-app.get('/', (req, res) => {
-  res.send('Hello, World!');
+const problems=[
+    {
+        id:1,
+        title:"Two Sum",
+        topic:"Array"
+    },
+    {
+        id:2,
+        title:"Three Sum",
+        topic:"Array"   
+    },
+    {
+        id:3,
+        title:"Four Sum",
+        topic:"Array"   
+    }
+];
+app.get('/problems', (req, res) => {
+    res.json(problems);
 });
 
 app.listen(port, () => {
